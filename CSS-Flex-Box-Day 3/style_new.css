@@ -1,0 +1,45 @@
+*{
+    box-sizing: border-box;
+    padding: 0px;
+    margin: 0px;
+}
+.flex-container,
+.flex-item-2{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+.flex-container{
+    padding: 12px;
+    /* background-color: grey;
+    color: blanchedalmond; */
+    box-shadow: 0px 4px 8px rgba(0,0,0,0.2);
+    font-size: 17px;
+    position: fixed;
+    width: 100%;
+    background-color: white;
+}
+.building{
+    background-image: url(https://www.w3schools.com/w3images/architect.jpg);
+    height: 100vh;
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    align-items: center;       /*y-axis*/
+    justify-content: center;   /*x-axis*/
+    margin: 0px 8px;
+}
+.building > p{
+    color: white;
+    font-size: 24px;
+    font-family: sans-serif;
+    word-spacing: 8px;;
+}
+.building > p > span{
+    display: inline-block;
+    font-weight: bold;
+    background-color: rgba(15, 14, 14, 0.777);
+    padding: 8px ;
+}

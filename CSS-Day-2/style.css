@@ -1,0 +1,18 @@
+* {
+        box-sizing: border-box; /* it fixes width and only height will increase*/
+        margin: 0px;
+        padding: 0px;
+      }
+      body {
+        background-color: lightgreen;
+      }
+      .box {
+        border: 4px solid black;
+        padding: 10px;
+        margin: 10px;
+        width: 200px;
+        background-color: lightblue;
+        text-align: center;
+        /* box-sizing: border-box; */
+        /* box-sizing: content-box; */
+      }
